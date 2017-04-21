@@ -1,1 +1,1 @@
-1. [Setup](https://github.com/lukechatton/deploy/setup)
+1. [Setup](https://github.com/lukechatton/deploy/wiki/setup)
