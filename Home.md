@@ -1,1 +1,1 @@
-Welcome to the deploy wiki!
+1. [Setup](https://github.com/lukechatton/deploy/setup)
